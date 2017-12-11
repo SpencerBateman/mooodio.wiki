@@ -1,9 +1,12 @@
 # Testing the app 
 
 ## A user searches for list of domain objects that match a criteria
-As a user, you can search for other users using the "Search Users" button on your Profile. The Profile is reached after logging in or following any link that says "Profile"
+As a user, you can search for other users and Boards using the "Search Users" and "Search Boards" buttons on your Profile, respectively. The Profile is reached after logging in or following any link that says "Profile"
 
 ## A user views details of a particular domain object listed in the search results
+After clicking on one of the "Search" buttons on their profile, a user is brought to a Search screen. They enter the name of the thing they'd like to search for, whether it be a User or a Board. Once they click search, a list of results will appear. They can view the details of their search by clicking on the name of one of the results. Clicking on a User will bring the active User to the profile of the other User they just clicked on. Clicking on a Board will bring the active User to that Board's Edit screen.
+
+Once again, the path for doing this is Login -> Profile -> click "Search Button" -> Enter search term in bar -> click "Search" -> Click on the name of a result.
 
 ## A user views all domain objects related to the user
 From their Profile, a user can see all of the boards that they own. The Profile is reached after logging in or following any link that says "Profile"
