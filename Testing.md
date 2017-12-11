@@ -18,6 +18,7 @@ A Designer can create a Board by clicking on the "Create Board" button on their 
 An Image is added onto a Board using the "Search Flickr" button. They reach this screen by logging into their Profile, either selecting an existing board or clicking "Create Board", and then they are on the Board Edit screen. Clicking "Search Flickr" bring up an overlay where the user can enter a search term, and click "Search". This will return a list of Image thumbnails, and clicking on one of these will create the Image on the Board.
 
 ## An admin creates a user
+An admin creates a user by going to the Admin View and clicking the button "Create User". This will generate a new user with no fields filled in, and forward the admin to the Admin User Edit Page, where they can fill in the fields to whatever they like.The admin gets here by first logging in. From their Profile they click "Enter Admin View" which will bring up the search bar. Here they can click on the "Create User" Button.
 
 ## An admin lists all users
 An admin lists all Designers by going to the Admin View and clicking "Search" with no criteria, and can do the same for Companies. The admin gets here by first logging in. From their Profile they click "Enter Admin View" which will bring up the search bar. It defaults to Designers, but they can select Designers or Companies at the top, and then clicking "Search" with no test will return all users. 
