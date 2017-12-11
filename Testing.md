@@ -1,22 +1,29 @@
 # Testing the app 
 
 ## A user searches for list of domain objects that match a criteria
-As a user, you can search for other users using the *search users* button on your profile.
+As a user, you can search for other users using the "Search Users" button on your Profile. The Profile is reached after logging in or following any link that says "Profile"
 
 ## A user views details of a particular domain object listed in the search results
 
 ## A user views all domain objects related to the user
+From their Profile, a user can see all of the boards that they own. The Profile is reached after logging in or following any link that says "Profile"
 
 ## A user views all other users related to the user
+From their Profile, a Designer can see everyone they are following, everyone following them, and what Companies they belong to. Likewise, a Company can see all of their Designers on their Profile. The Profile is reached after logging in or following any link that says "Profile"
 
 ## A user related to a domain object
+A Designer can create a Board by clicking on the "Create Board" button on their Profile. The Profile is reached after logging in or following any link that says "Profile"
 
 ## A domain object related to another domain object
+An Image is added onto a Board using the "Search Flickr" button. They reach this screen by logging into their Profile, either selecting an existing board or clicking "Create Board", and then they are on the Board Edit screen. Clicking "Search Flickr" bring up an overlay where the user can enter a search term, and click "Search". This will return a list of Image thumbnails, and clicking on one of these will create the Image on the Board.
 
 ## An admin creates a user
 
 ## An admin lists all users
+An admin lists all Designers by going to the Admin View and clicking "Search" with no criteria, and can do the same for Companies. The admin gets here by first logging in. From their Profile they click "Enter Admin View" which will bring up the search bar. It defaults to Designers, but they can select Designers or Companies at the top, and then clicking "Search" with no test will return all users. 
 
 ## An admin edits/updates a particular user
+After searching for a user, the admin can select the "Edit" button on their search result to bring up the Admin User Edit page. From this page, the admin can change any field on the user's Profile and update it. The admin reaches this state by following the steps specified in "An admin lists all users" and then clicking on the "Edit" button of a search result.
 
 ## An admin removes a user
+After searching for a user, the admin can click on the "X" in their search result to remove them. The admin reaches this state by following the steps specified in "An admin lists all users", and then clicking on the "X"  button of a search result.
