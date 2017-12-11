@@ -1,5 +1,8 @@
 # Testing the app 
 
+## A user related to another user
+A User can search for other Users by clicking on "Search Users" on their Profile page. Once they enter their search term and click "Search", a list of results will appear. By clicking on the name of one of these results, the User is brought to a page where they can view someone else's profile. There is a "Follow" button on this page, and the active User can click it to follow the viewed User. The active User will then appear in the viewed User's "Followed By" list on their Profile, and the viewed User will appear in the "Following: " list on the Profile of the active User. If the active User is following the viewed User already, they will see an "Unfollow" button instead which will remove them from each other's lists. 
+
 ## A user searches for list of domain objects that match a criteria
 As a user, you can search for other users and Boards using the "Search Users" and "Search Boards" buttons on your Profile, respectively. After clicking on one of these search buttons, the active User will be brought to a Search page, which has a search bar. They enter the name of the thing they are searching for, and click "Search". A list of results will be generated. The Profile is reached after logging in or following any link that says "Profile"
 
