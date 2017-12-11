@@ -1,1 +1,3 @@
-Prototype
+Heroku Prototype Link: https://mooodio.herokuapp.com/login
+
+The link above shows the prototype functionality we created for Mooodio, where you can register a new user, log in, create a Mood Board, and follow another User. This functionality has remained consistent throughout the development process, so although this functionality is being exhibited in our final project, it has not changed since the prototype stages. 
