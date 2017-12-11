@@ -1,6 +1,7 @@
 # Testing the app 
 
 ## A user searches for list of domain objects that match a criteria
+As a user, you can search for other users using the *search users* button on your profile.
 
 ## A user views details of a particular domain object listed in the search results
 
